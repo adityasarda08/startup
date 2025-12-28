@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: #000;
+    color: #fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    position: sticky;
+    top: 0;
+    background: #000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #f5a623;
+}
+
+.logo {
+    color: #f5a623;
+    font-weight: 700;
+    font-size: 22px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.login-btn {
+    color: #f5a623;
+    border: 1px solid #f5a623;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+/* ================= INTRO ================= */
+.intro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 50px;
+}
+
+.intro-text {
+    width: 55%;
+}
+
+.intro-text h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    background-color: #f5a623;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.intro-image img {
+    width: 300px;
+}
+
+/* ================= CONTACT ================= */
+.contact {
+    padding: 50px;
+}
+
+.contact h2 {
+    color: #f5a623;
+    margin-bottom: 25px;
+}
+
+.contact input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    background: transparent;
+    border: 1px solid #f5a623;
+    border-radius: 20px;
+    color: #fff;
+}
+
+.contact input {
+    transition: border 0.2s ease;
+}
+
+
+.contact input:focus {
+    outline: none;              /* remove browser outline */
+    box-shadow: none;           /* remove glow */
+    border: 2px solid #1e90ff;
+}
+
+.contact button {
+    display: block;
+    margin: 20px auto 0;
+}
+
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+
+/* ================= TABLE ================= */
+.table-section {
+    padding: 50px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+}
+
+th, td {
+    border: 1px solid #f5a623;
+    padding: 12px;
+    text-align: left;
+}
+
+thead {
+    color: #f5a623;
+}
+
+tfoot {
+    background-color: #f5a623;
+    color: #000;
+    font-weight: 600;
+}
